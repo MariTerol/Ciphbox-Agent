@@ -1,4 +1,4 @@
-# 🛡️ Ciphbox Agent
+#  Ciphbox Agent
 
 Adaptação defensiva do [DIO Agent](https://github.com/digitalinnovationone/dio-agent) transformada em mentor de **AppSec e triagem de incidentes** para laboratório, rodando no **Hermes Agent**.
 
@@ -6,7 +6,7 @@ Em vez de apenas responder de forma genérica, esta evolução adiciona regras e
 
 ---
 
-## 🎯 O que esta adaptação faz
+##  O que esta adaptação faz
 
 - **Especialização AppSec (`vulnerability-analysis`):** revisa código e configurações inseguras, exige contexto antes de comandos operacionais, enquadra no MITRE ATT&CK, orienta correções (ex.: consultas parametrizadas, `Argon2id`/`scrypt`) e separa falhas mitigadas de riscos residuais.
 - **Triagem defensiva (`incident-triage`):** organiza prioridade de resposta a anomalias em logs (ex.: sequência de `401`/`403` seguida de `200` em rota administrativa), prioriza preservação forense antes de alterar o host e separa evidência de hipótese.
@@ -15,7 +15,7 @@ Em vez de apenas responder de forma genérica, esta evolução adiciona regras e
 
 ---
 
-## 📁 Arquivos criados e alterados
+##  Arquivos criados e alterados
 
 | Caminho | Papel |
 |---------|-------|
@@ -30,7 +30,7 @@ Em vez de apenas responder de forma genérica, esta evolução adiciona regras e
 
 ---
 
-## 🚀 Como rodar no Hermes
+##  Como rodar no Hermes
 
 1. Abra o terminal na **raiz** deste repositório (`Ciphbox-Agent`):
    ```powershell
