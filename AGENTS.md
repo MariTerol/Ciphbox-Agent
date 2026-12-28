@@ -36,6 +36,7 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Revisão de portfólio | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos | `skills/portfolio-review/SKILL.md` |
 | Caminho AI Builder | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir | `skills/ai-builder-path/SKILL.md` |
 | `vulnerability-analysis` | `skills/vulnerability-analysis/SKILL.md` | Revisão defensiva de vulnerabilidades, enquadramento MITRE ATT&CK, revalidação de correções e reporte de riscos residuais. |
+| `incident-triage` | `skills/incident-triage/SKILL.md` | Triagem inicial de incidentes, preservação de evidências, análise de logs e recuperação segura. |
 
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
 
